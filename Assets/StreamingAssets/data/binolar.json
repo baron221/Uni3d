@@ -1,0 +1,309 @@
+{
+ "meta": {
+  "manba": "Sinov ma'lumotlari",
+  "yangilangan": "2026-12-18T09:00:00+05:00"
+ },
+ "izoh": "Joylashuv sxematik namuna: haqiqiy bosh reja bilan almashtiriladi",
+ "binolar": [
+  {
+   "id": "b1",
+   "nomi": {
+    "uz": "Bosh bino",
+    "ru": "Главный корпус",
+    "en": "Main building"
+   },
+   "x": 420,
+   "y": 80,
+   "w": 170,
+   "h": 84,
+   "qavat": 5,
+   "aud": 24,
+   "lab": 2,
+   "dars": 38,
+   "ariza": 3,
+   "band": 62,
+   "kam": 16,
+   "kam_on": 16,
+   "qisqa": {
+    "uz": "Bosh bino",
+    "ru": "Главный",
+    "en": "Main"
+   }
+  },
+  {
+   "id": "b2",
+   "nomi": {
+    "uz": "1-o'quv binosi",
+    "ru": "Учебный корпус 1",
+    "en": "Teaching block 1"
+   },
+   "x": 150,
+   "y": 110,
+   "w": 92,
+   "h": 160,
+   "qavat": 4,
+   "aud": 46,
+   "lab": 6,
+   "dars": 92,
+   "ariza": 2,
+   "band": 81,
+   "kam": 14,
+   "kam_on": 13,
+   "qisqa": {
+    "uz": "1-bino",
+    "ru": "Корпус 1",
+    "en": "Block 1"
+   }
+  },
+  {
+   "id": "b3",
+   "nomi": {
+    "uz": "2-o'quv binosi",
+    "ru": "Учебный корпус 2",
+    "en": "Teaching block 2"
+   },
+   "x": 280,
+   "y": 235,
+   "w": 140,
+   "h": 78,
+   "qavat": 4,
+   "aud": 42,
+   "lab": 8,
+   "dars": 86,
+   "ariza": 4,
+   "band": 77,
+   "kam": 14,
+   "kam_on": 14,
+   "qisqa": {
+    "uz": "2-bino",
+    "ru": "Корпус 2",
+    "en": "Block 2"
+   }
+  },
+  {
+   "id": "b4",
+   "nomi": {
+    "uz": "3-o'quv binosi",
+    "ru": "Учебный корпус 3",
+    "en": "Teaching block 3"
+   },
+   "x": 620,
+   "y": 100,
+   "w": 92,
+   "h": 170,
+   "qavat": 5,
+   "aud": 48,
+   "lab": 10,
+   "dars": 97,
+   "ariza": 1,
+   "band": 84,
+   "kam": 15,
+   "kam_on": 14,
+   "qisqa": {
+    "uz": "3-bino",
+    "ru": "Корпус 3",
+    "en": "Block 3"
+   }
+  },
+  {
+   "id": "b5",
+   "nomi": {
+    "uz": "4-o'quv binosi",
+    "ru": "Учебный корпус 4",
+    "en": "Teaching block 4"
+   },
+   "x": 450,
+   "y": 250,
+   "w": 120,
+   "h": 70,
+   "qavat": 3,
+   "aud": 36,
+   "lab": 6,
+   "dars": 70,
+   "ariza": 2,
+   "band": 69,
+   "kam": 12,
+   "kam_on": 12,
+   "qisqa": {
+    "uz": "4-bino",
+    "ru": "Корпус 4",
+    "en": "Block 4"
+   }
+  },
+  {
+   "id": "b6",
+   "nomi": {
+    "uz": "Laboratoriya korpusi",
+    "ru": "Лабораторный корпус",
+    "en": "Laboratory block"
+   },
+   "x": 150,
+   "y": 335,
+   "w": 112,
+   "h": 92,
+   "qavat": 4,
+   "aud": 18,
+   "lab": 24,
+   "dars": 44,
+   "ariza": 3,
+   "band": 58,
+   "kam": 12,
+   "kam_on": 11,
+   "qisqa": {
+    "uz": "Lab. korpus",
+    "ru": "Лаб. корпус",
+    "en": "Labs"
+   }
+  },
+  {
+   "id": "b7",
+   "nomi": {
+    "uz": "Axborot-resurs markazi",
+    "ru": "Информационно-ресурсный центр",
+    "en": "Library and resource centre"
+   },
+   "x": 470,
+   "y": 385,
+   "w": 112,
+   "h": 88,
+   "qavat": 3,
+   "aud": 12,
+   "lab": 4,
+   "dars": 18,
+   "ariza": 1,
+   "band": 46,
+   "kam": 10,
+   "kam_on": 10,
+   "qisqa": {
+    "uz": "ARM",
+    "ru": "ИРЦ",
+    "en": "Library"
+   }
+  },
+  {
+   "id": "b8",
+   "nomi": {
+    "uz": "Faollar zali",
+    "ru": "Актовый зал",
+    "en": "Assembly hall"
+   },
+   "x": 300,
+   "y": 405,
+   "w": 112,
+   "h": 70,
+   "qavat": 2,
+   "aud": 4,
+   "lab": 0,
+   "dars": 6,
+   "ariza": 0,
+   "band": 35,
+   "kam": 6,
+   "kam_on": 6,
+   "qisqa": {
+    "uz": "Faollar zali",
+    "ru": "Актовый зал",
+    "en": "Hall"
+   }
+  },
+  {
+   "id": "b9",
+   "nomi": {
+    "uz": "Sport majmuasi",
+    "ru": "Спортивный комплекс",
+    "en": "Sports centre"
+   },
+   "x": 640,
+   "y": 335,
+   "w": 112,
+   "h": 92,
+   "qavat": 2,
+   "aud": 6,
+   "lab": 0,
+   "dars": 14,
+   "ariza": 2,
+   "band": 52,
+   "kam": 8,
+   "kam_on": 7,
+   "qisqa": {
+    "uz": "Sport",
+    "ru": "Спорт",
+    "en": "Sports"
+   }
+  },
+  {
+   "id": "b10",
+   "nomi": {
+    "uz": "Ovqatlanish bloki",
+    "ru": "Столовая",
+    "en": "Dining hall"
+   },
+   "x": 150,
+   "y": 485,
+   "w": 104,
+   "h": 62,
+   "qavat": 1,
+   "aud": 0,
+   "lab": 0,
+   "dars": 0,
+   "ariza": 1,
+   "band": 70,
+   "kam": 6,
+   "kam_on": 6,
+   "qisqa": {
+    "uz": "Oshxona",
+    "ru": "Столовая",
+    "en": "Dining"
+   }
+  },
+  {
+   "id": "b11",
+   "nomi": {
+    "uz": "1-talabalar turar joyi",
+    "ru": "Общежитие 1",
+    "en": "Residence hall 1"
+   },
+   "x": 770,
+   "y": 470,
+   "w": 72,
+   "h": 150,
+   "qavat": 9,
+   "aud": 0,
+   "lab": 0,
+   "dars": 0,
+   "ariza": 3,
+   "band": 94,
+   "kam": 18,
+   "kam_on": 17,
+   "qisqa": {
+    "uz": "TTJ-1",
+    "ru": "Общ. 1",
+    "en": "Res. 1"
+   }
+  },
+  {
+   "id": "b12",
+   "nomi": {
+    "uz": "2-talabalar turar joyi",
+    "ru": "Общежитие 2",
+    "en": "Residence hall 2"
+   },
+   "x": 870,
+   "y": 470,
+   "w": 72,
+   "h": 150,
+   "qavat": 9,
+   "aud": 0,
+   "lab": 0,
+   "dars": 0,
+   "ariza": 2,
+   "band": 88,
+   "kam": 17,
+   "kam_on": 16,
+   "qisqa": {
+    "uz": "TTJ-2",
+    "ru": "Общ. 2",
+    "en": "Res. 2"
+   }
+  }
+ ]
+}
