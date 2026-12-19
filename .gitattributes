@@ -1,0 +1,31 @@
+# Katta (binar) fayllar Git LFS'da saqlanadi.
+# Birinchi marta: `git lfs install` (har kompyuterda bir marta).
+
+# 3D modellar
+*.blend filter=lfs diff=lfs merge=lfs -text
+*.fbx   filter=lfs diff=lfs merge=lfs -text
+*.glb   filter=lfs diff=lfs merge=lfs -text
+*.obj   filter=lfs diff=lfs merge=lfs -text
+
+# Unreal Engine aktivlari
+*.uasset filter=lfs diff=lfs merge=lfs -text
+*.umap   filter=lfs diff=lfs merge=lfs -text
+
+# Teksturalar
+*.psd filter=lfs diff=lfs merge=lfs -text
+*.tga filter=lfs diff=lfs merge=lfs -text
+*.exr filter=lfs diff=lfs merge=lfs -text
+*.hdr filter=lfs diff=lfs merge=lfs -text
+
+# Video va ovoz
+*.mp4 filter=lfs diff=lfs merge=lfs -text
+*.wav filter=lfs diff=lfs merge=lfs -text
+
+# Matn fayllari: qator oxirini Git o'zi moslaydi
+*.cs   text
+*.cpp  text
+*.h    text
+*.py   text
+*.json text
+*.ini  text
+*.md   text

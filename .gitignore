@@ -1,23 +1,17 @@
-# Unity
-/[Ll]ibrary/
-/[Tt]emp/
-/[Oo]bj/
-/[Bb]uild/
-/[Bb]uilds/
-/[Ll]ogs/
-/[Uu]ser[Ss]ettings/
-/[Mm]emoryCaptures/
-/[Rr]ecordings/
-*.csproj
-*.sln
-*.suo
-*.user
-*.pidb
-*.booproj
-*.unityproj
+# Har loyihaning o'z .gitignore fayli bor: unity/CampusBrain3D/, unreal/CampusBrain/.
+# Bu yerda faqat umumiy qoidalar.
+
+# Operatsion tizim va muharrirlar
+.DS_Store
+Thumbs.db
+desktop.ini
 .vs/
 .vscode/
 .idea/
-*.apk
-*.aab
-.DS_Store
+
+# Blender zaxira nusxalari (univ-app.blend1, ...)
+*.blend[0-9]
+
+# Python
+__pycache__/
+*.pyc

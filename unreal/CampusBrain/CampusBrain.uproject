@@ -1,0 +1,13 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.4",
+	"Category": "",
+	"Description": "NPUU Campus Brain - 3D kampus (sinov)",
+	"Modules": [
+		{
+			"Name": "CampusBrain",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}

@@ -1,0 +1,392 @@
+{
+ "manba": "namuna (haqiqiy model emas)",
+ "namuna": true,
+ "birlik": "metr (Blender koordinatasi)",
+ "qavat_balandligi": 4.3,
+ "sahna_min": [
+  0,
+  0,
+  0
+ ],
+ "sahna_max": [
+  80,
+  38,
+  8.3
+ ],
+ "xonalar": [
+  {
+   "raqam": "1001",
+   "nomi": "Kutubxona",
+   "qavat": 1,
+   "min": [
+    0,
+    0,
+    0.0
+   ],
+   "max": [
+    18,
+    12,
+    4.0
+   ],
+   "maydon": 216,
+   "maydon_taxminiy": true
+  },
+  {
+   "raqam": "1010",
+   "nomi": "Kafe",
+   "qavat": 1,
+   "min": [
+    18,
+    0,
+    0.0
+   ],
+   "max": [
+    30,
+    12,
+    4.0
+   ],
+   "maydon": 144,
+   "maydon_taxminiy": true
+  },
+  {
+   "raqam": "1073",
+   "nomi": "Vestibyul",
+   "qavat": 1,
+   "min": [
+    30,
+    0,
+    0.0
+   ],
+   "max": [
+    52,
+    16,
+    4.0
+   ],
+   "maydon": 352,
+   "maydon_taxminiy": true
+  },
+  {
+   "raqam": "1077",
+   "nomi": "Xoll",
+   "qavat": 1,
+   "min": [
+    52,
+    0,
+    0.0
+   ],
+   "max": [
+    64,
+    12,
+    4.0
+   ],
+   "maydon": 144,
+   "maydon_taxminiy": true
+  },
+  {
+   "raqam": "1036",
+   "nomi": "Oshxona zali",
+   "qavat": 1,
+   "min": [
+    64,
+    0,
+    0.0
+   ],
+   "max": [
+    80,
+    12,
+    4.0
+   ],
+   "maydon": 192,
+   "maydon_taxminiy": true
+  },
+  {
+   "raqam": "1028",
+   "nomi": "Zina holli",
+   "qavat": 1,
+   "min": [
+    0,
+    12,
+    0.0
+   ],
+   "max": [
+    8,
+    20,
+    4.0
+   ],
+   "maydon": 64,
+   "maydon_taxminiy": true
+  },
+  {
+   "raqam": "1113",
+   "nomi": "Zina holli",
+   "qavat": 1,
+   "min": [
+    72,
+    12,
+    0.0
+   ],
+   "max": [
+    80,
+    20,
+    4.0
+   ],
+   "maydon": 64,
+   "maydon_taxminiy": true
+  },
+  {
+   "raqam": "1134",
+   "nomi": "Hovli",
+   "qavat": 1,
+   "min": [
+    10,
+    16,
+    0.0
+   ],
+   "max": [
+    26,
+    30,
+    4.0
+   ],
+   "maydon": 224,
+   "maydon_taxminiy": true
+  },
+  {
+   "raqam": "1135",
+   "nomi": "Hovli",
+   "qavat": 1,
+   "min": [
+    56,
+    16,
+    0.0
+   ],
+   "max": [
+    70,
+    30,
+    4.0
+   ],
+   "maydon": 196,
+   "maydon_taxminiy": true
+  },
+  {
+   "raqam": "1041",
+   "nomi": "Kabinet",
+   "qavat": 1,
+   "min": [
+    0,
+    30,
+    0.0
+   ],
+   "max": [
+    10,
+    38,
+    4.0
+   ],
+   "maydon": 80,
+   "maydon_taxminiy": true
+  },
+  {
+   "raqam": "1046",
+   "nomi": "Kabinet",
+   "qavat": 1,
+   "min": [
+    10,
+    30,
+    0.0
+   ],
+   "max": [
+    20,
+    38,
+    4.0
+   ],
+   "maydon": 80,
+   "maydon_taxminiy": true
+  },
+  {
+   "raqam": "1047",
+   "nomi": "Kabinet",
+   "qavat": 1,
+   "min": [
+    20,
+    30,
+    0.0
+   ],
+   "max": [
+    30,
+    38,
+    4.0
+   ],
+   "maydon": 80,
+   "maydon_taxminiy": true
+  },
+  {
+   "raqam": "2030",
+   "nomi": "Auditoriya",
+   "qavat": 2,
+   "min": [
+    0,
+    0,
+    4.3
+   ],
+   "max": [
+    16,
+    12,
+    8.3
+   ],
+   "maydon": 192,
+   "maydon_taxminiy": true
+  },
+  {
+   "raqam": "2031",
+   "nomi": "Auditoriya",
+   "qavat": 2,
+   "min": [
+    16,
+    0,
+    4.3
+   ],
+   "max": [
+    32,
+    12,
+    8.3
+   ],
+   "maydon": 192,
+   "maydon_taxminiy": true
+  },
+  {
+   "raqam": "2040",
+   "nomi": "Zina zali (LK-2)",
+   "qavat": 2,
+   "min": [
+    0,
+    12,
+    4.3
+   ],
+   "max": [
+    8,
+    20,
+    8.3
+   ],
+   "maydon": 64,
+   "maydon_taxminiy": true
+  },
+  {
+   "raqam": "2106",
+   "nomi": "Zina zali (LK-5)",
+   "qavat": 2,
+   "min": [
+    72,
+    12,
+    4.3
+   ],
+   "max": [
+    80,
+    20,
+    8.3
+   ],
+   "maydon": 64,
+   "maydon_taxminiy": true
+  },
+  {
+   "raqam": "2154",
+   "nomi": "Markaziy ochiq hovli",
+   "qavat": 2,
+   "min": [
+    30,
+    14,
+    4.3
+   ],
+   "max": [
+    52,
+    30,
+    8.3
+   ],
+   "maydon": 352,
+   "maydon_taxminiy": true
+  },
+  {
+   "raqam": "2060",
+   "nomi": "Kafedra",
+   "qavat": 2,
+   "min": [
+    32,
+    0,
+    4.3
+   ],
+   "max": [
+    46,
+    12,
+    8.3
+   ],
+   "maydon": 168,
+   "maydon_taxminiy": true
+  },
+  {
+   "raqam": "2061",
+   "nomi": "Kafedra",
+   "qavat": 2,
+   "min": [
+    46,
+    0,
+    4.3
+   ],
+   "max": [
+    60,
+    12,
+    8.3
+   ],
+   "maydon": 168,
+   "maydon_taxminiy": true
+  },
+  {
+   "raqam": "2070",
+   "nomi": "Auditoriya",
+   "qavat": 2,
+   "min": [
+    60,
+    0,
+    4.3
+   ],
+   "max": [
+    80,
+    12,
+    8.3
+   ],
+   "maydon": 240,
+   "maydon_taxminiy": true
+  },
+  {
+   "raqam": "2080",
+   "nomi": "Kabinet",
+   "qavat": 2,
+   "min": [
+    0,
+    30,
+    4.3
+   ],
+   "max": [
+    12,
+    38,
+    8.3
+   ],
+   "maydon": 96,
+   "maydon_taxminiy": true
+  },
+  {
+   "raqam": "2081",
+   "nomi": "Kabinet",
+   "qavat": 2,
+   "min": [
+    12,
+    30,
+    4.3
+   ],
+   "max": [
+    24,
+    38,
+    8.3
+   ],
+   "maydon": 96,
+   "maydon_taxminiy": true
+  }
+ ]
+}
