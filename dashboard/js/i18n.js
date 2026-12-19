@@ -1,6 +1,7 @@
 // Interfeys matnlari: o'zbek (lotin), rus, ingliz. Yangi matn qo'shilsa, uchala tilga ham yoziladi.
 export const T = {
   uz: {
+    api_izoh: "Bu yerda namuna jadval. Jonli holat server.py API'sidan (/api/v1/xonalar) keladi.",
     t_bino3d: "3D bino", x_hozir: "Xonalar hozir", x_royxat: "Xonalar va bugungi jadval", xona: "Xona", hozir: "Hozir", keyingi: "Keyingi", bosh: "bo'sh", bugun_yoq: "bugun yo'q", dars_xona: "Dars xonalari", hozir_band: "Hozir dars bor", bosh_xona: "Hozir bo'sh", ort_band: "Bugungi o'rtacha bandlik", sigim: "Sig'imi", ps_yoq: "3D oqim hali ulanmagan", ps_izoh: "Unreal Pixel Streaming tayyor bo'lgach, manzili js/data.js dagi CONFIG.pixel_streaming ga yoziladi va bino shu yerda ko'rinadi.", tanlang: "Ro'yxatdan xonani tanlang", tanlangan: "Tanlangan xona", qavat_n: "-qavat",
     univ: "Nizomiy nomidagi O'zbekiston milliy pedagogika universiteti",
     sinov: "Sinov ma'lumotlari: raqamlar o'ylab topilgan",
@@ -36,6 +37,7 @@ export const T = {
     bulutli: "bulutli", namlik: "namlik"
   },
   ru: {
+    api_izoh: "Здесь пример расписания. Актуальные данные приходят из API server.py (/api/v1/xonalar).",
     t_bino3d: "3D здание", x_hozir: "Аудитории сейчас", x_royxat: "Аудитории и расписание на сегодня", xona: "Ауд.", hozir: "Сейчас", keyingi: "Далее", bosh: "свободна", bugun_yoq: "сегодня нет", dars_xona: "Учебные аудитории", hozir_band: "Идёт занятие", bosh_xona: "Свободны", ort_band: "Средняя загрузка сегодня", sigim: "Вместимость", ps_yoq: "3D-трансляция ещё не подключена", ps_izoh: "Когда Unreal Pixel Streaming будет готов, его адрес указывается в CONFIG.pixel_streaming в js/data.js, и здание появится здесь.", tanlang: "Выберите аудиторию в списке", tanlangan: "Выбранная аудитория", qavat_n: " этаж",
     univ: "Национальный педагогический университет Узбекистана имени Низами",
     sinov: "Тестовые данные: цифры вымышленные",
@@ -71,6 +73,7 @@ export const T = {
     bulutli: "облачно", namlik: "влажность"
   },
   en: {
+    api_izoh: "Sample timetable shown. Live status comes from the server.py API (/api/v1/xonalar).",
     t_bino3d: "3D building", x_hozir: "Rooms now", x_royxat: "Rooms and today's timetable", xona: "Room", hozir: "Now", keyingi: "Next", bosh: "free", bugun_yoq: "none today", dars_xona: "Teaching rooms", hozir_band: "In class now", bosh_xona: "Free now", ort_band: "Average use today", sigim: "Capacity", ps_yoq: "3D stream not connected yet", ps_izoh: "Once Unreal Pixel Streaming is ready, put its address in CONFIG.pixel_streaming in js/data.js and the building appears here.", tanlang: "Pick a room from the list", tanlangan: "Selected room", qavat_n: " floor",
     univ: "Nizami National Pedagogical University of Uzbekistan",
     sinov: "Test data: the figures are made up",

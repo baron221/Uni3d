@@ -124,7 +124,7 @@ function bino3d() {
       <p class="light">${t('keyingi')}: ${s.band < 0 ? '–' : s.keyingi_dars ? esc(darsM(s.keyingi_dars)) : t('bugun_yoq')}</p>`
     : `<p class="light">${t('tanlang')}</p>`;
   return [[
-    card('xroy', t('x_royxat'), `<div class="xlist">${royxat}</div>`, m)
+    card('xroy', t('x_royxat'), `${CONFIG.manba === 'json' ? `<p class="light">${t('api_izoh')}</p>` : ''}<div class="xlist">${royxat}</div>`, m)
   ], [
     card('xhoz', t('x_hozir'), `<div class="grid2">${stat(dx.length, t('dars_xona'))}${stat(band.length, t('hozir_band'), '', 'hot')}${stat(dx.length - band.length, t('bosh_xona'), '', 'ok')}${stat(ort + '%', t('ort_band'))}</div>${hbars(dx.map(x => [x.raqam, x.band]), 100, v => v + '%', bandColor)}`, m),
     card('xtan', s ? `${t('tanlangan')}: ${s.raqam} ${s.nomi}` : t('tanlangan'), tanl, m)
