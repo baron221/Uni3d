@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NPUU Campus Brain</title>
+<meta name="claude:search" content="A dark video-wall style campus dashboard prototype for a university, with a clickable schematic 2D campus map in the centre and KPI cards on both sides. It shows campus size, students, regions of origin, teaching staff, faculties, maintenance requests and camera status, with tabs for overview, education, research, partnerships and a 3D building view that lists rooms by floor with their current class and leaves room for a live 3D stream. All figures are made-up test data. Also known as a smart campus control room screen or campus command centre.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="mark" aria-hidden="true">NPUU</div>
+    <div><h1>Campus Brain</h1><p data-t="univ">Nizomiy nomidagi O'zbekiston milliy pedagogika universiteti</p></div>
+  </div>
+  <div class="flag" data-t="sinov">Sinov ma'lumotlari: raqamlar o'ylab topilgan</div>
+  <div class="now">
+    <div class="wx" id="wx"></div>
+    <div class="dt" id="date"></div>
+    <time id="clock">--:--:--</time>
+  </div>
+  <div class="ctl">
+    <button id="l-uz" aria-pressed="true">UZ</button>
+    <button id="l-ru" aria-pressed="false">RU</button>
+    <button id="l-en" aria-pressed="false">EN</button>
+    <button id="auto" aria-pressed="false" data-t="avto">Avto aylanish</button>
+  </div>
+</header>
+
+<main class="wall">
+  <section class="col" id="left" aria-live="polite"></section>
+  <section class="mapwrap">
+    <div class="maphead">
+      <div class="layers"><span data-t="qatlam">Qatlamlar</span>
+        <button id="ly-kam" aria-pressed="true" data-t="kameralar">Kameralar</button>
+        <button id="ly-ariza" aria-pressed="true" data-t="arizalar">Arizalar</button>
+        <button id="ly-band" aria-pressed="false" data-t="bandlik">Bandlik</button>
+      </div>
+      <div class="camsum" id="camsum"></div>
+    </div>
+    <svg id="map" viewBox="0 0 1000 680" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Kampus xaritasi"></svg>
+    <div class="info" id="info"></div>
+    <div class="v3d" id="v3d" hidden></div>
+    <p class="note" data-t="xarita_izoh">Sxematik namuna: binolar joylashuvi haqiqiy bosh reja bilan almashtiriladi</p>
+  </section>
+  <section class="col" id="right" aria-live="polite"></section>
+</main>
+
+<nav class="tabs" role="tablist">
+  <button role="tab" id="tab-umumiy" aria-selected="true" data-t="t_umumiy">Umumiy</button>
+  <button role="tab" id="tab-talim" aria-selected="false" data-t="t_talim">Ta'lim</button>
+  <button role="tab" id="tab-ilmiy" aria-selected="false" data-t="t_ilmiy">Ilmiy ish</button>
+  <button role="tab" id="tab-hamkorlik" aria-selected="false" data-t="t_hamkorlik">Hamkorlik</button>
+  <button role="tab" id="tab-bino3d" aria-selected="false" data-t="t_bino3d">3D bino</button>
+</nav>
+
+<dialog id="dlg"><button class="x" id="dlg-x" data-t="yopish">Yopish</button><div id="dlg-body"></div></dialog>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

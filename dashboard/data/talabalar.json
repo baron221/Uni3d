@@ -1,0 +1,7 @@
+{ "meta": {"manba": "Sinov ma'lumotlari", "yangilangan": "2026-12-18T09:00:00+05:00"},
+  "jami": 16400,
+  "daraja": {"bakalavr": 14820, "magistr": 1460, "doktorantura": 120},
+  "talim_shakli": {"kunduzgi": 11900, "sirtqi": 3700, "kechki": 800},
+  "tolov": {"grant": 3100, "kontrakt": 13300},
+  "fakultetlar_kesimida": [["1-fakultet",2100],["2-fakultet",1850],["3-fakultet",1720],["4-fakultet",1690],["5-fakultet",1640],["6-fakultet",1580],["7-fakultet",1530],["8-fakultet",1480],["9-fakultet",1460],["10-fakultet",1350]]
+}

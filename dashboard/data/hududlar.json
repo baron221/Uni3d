@@ -1,0 +1,19 @@
+{ "meta": {"manba": "Sinov ma'lumotlari", "yangilangan": "2026-12-18T09:00:00+05:00"},
+  "xorijiy": 85,
+  "hududlar": [
+    {"id":"qr","nomi":"Qoraqalpog'iston R.","qator":0,"ustun":0,"soni":545},
+    {"id":"nv","nomi":"Navoiy","qator":0,"ustun":2,"soni":480},
+    {"id":"jz","nomi":"Jizzax","qator":0,"ustun":3,"soni":860},
+    {"id":"tv","nomi":"Toshkent vil.","qator":0,"ustun":4,"soni":2410},
+    {"id":"nm","nomi":"Namangan","qator":0,"ustun":5,"soni":990},
+    {"id":"xr","nomi":"Xorazm","qator":1,"ustun":0,"soni":610},
+    {"id":"bx","nomi":"Buxoro","qator":1,"ustun":1,"soni":720},
+    {"id":"sm","nomi":"Samarqand","qator":1,"ustun":2,"soni":1380},
+    {"id":"sr","nomi":"Sirdaryo","qator":1,"ustun":3,"soni":640},
+    {"id":"ts","nomi":"Toshkent sh.","qator":1,"ustun":4,"soni":2950},
+    {"id":"an","nomi":"Andijon","qator":1,"ustun":5,"soni":1020},
+    {"id":"qd","nomi":"Qashqadaryo","qator":2,"ustun":2,"soni":1290},
+    {"id":"sx","nomi":"Surxondaryo","qator":2,"ustun":3,"soni":1240},
+    {"id":"fg","nomi":"Farg'ona","qator":2,"ustun":5,"soni":1180}
+  ]
+}

@@ -1,0 +1,1606 @@
+{
+ "meta": {
+  "manba": "Dars jadvali (namuna)",
+  "yangilangan": "2026-12-19T09:00:00+05:00"
+ },
+ "namuna": true,
+ "izoh": "Sinov ma'lumotlari. Xonalar ro'yxati unreal/CampusBrain/Content/Data/xonalar.json bilan bir xil; jadval o'ylab topilgan. kun: 1 = dushanba.",
+ "paralar": [
+  {
+   "para": 1,
+   "boshlanish": "08:30",
+   "tugash": "09:50"
+  },
+  {
+   "para": 2,
+   "boshlanish": "10:00",
+   "tugash": "11:20"
+  },
+  {
+   "para": 3,
+   "boshlanish": "11:30",
+   "tugash": "12:50"
+  },
+  {
+   "para": 4,
+   "boshlanish": "13:30",
+   "tugash": "14:50"
+  },
+  {
+   "para": 5,
+   "boshlanish": "15:00",
+   "tugash": "16:20"
+  },
+  {
+   "para": 6,
+   "boshlanish": "16:30",
+   "tugash": "17:50"
+  }
+ ],
+ "xonalar": [
+  {
+   "raqam": "1001",
+   "nomi": "Kutubxona",
+   "qavat": 1,
+   "sigim": 80,
+   "jadval": []
+  },
+  {
+   "raqam": "1010",
+   "nomi": "Kafe",
+   "qavat": 1,
+   "sigim": null,
+   "jadval": []
+  },
+  {
+   "raqam": "1073",
+   "nomi": "Vestibyul",
+   "qavat": 1,
+   "sigim": null,
+   "jadval": []
+  },
+  {
+   "raqam": "1077",
+   "nomi": "Xoll",
+   "qavat": 1,
+   "sigim": null,
+   "jadval": []
+  },
+  {
+   "raqam": "1036",
+   "nomi": "Oshxona zali",
+   "qavat": 1,
+   "sigim": null,
+   "jadval": []
+  },
+  {
+   "raqam": "1028",
+   "nomi": "Zina holli",
+   "qavat": 1,
+   "sigim": null,
+   "jadval": []
+  },
+  {
+   "raqam": "1113",
+   "nomi": "Zina holli",
+   "qavat": 1,
+   "sigim": null,
+   "jadval": []
+  },
+  {
+   "raqam": "1134",
+   "nomi": "Hovli",
+   "qavat": 1,
+   "sigim": null,
+   "jadval": []
+  },
+  {
+   "raqam": "1135",
+   "nomi": "Hovli",
+   "qavat": 1,
+   "sigim": null,
+   "jadval": []
+  },
+  {
+   "raqam": "1041",
+   "nomi": "Kabinet",
+   "qavat": 1,
+   "sigim": 20,
+   "jadval": [
+    {
+     "kun": 1,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Psixologiya",
+     "guruh": "MT-31"
+    },
+    {
+     "kun": 1,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Dasturlash 2",
+     "guruh": "PD-11"
+    },
+    {
+     "kun": 1,
+     "para": 6,
+     "boshlanish": "16:30",
+     "tugash": "17:50",
+     "fan": "Veb texnologiyalar",
+     "guruh": "FM2"
+    },
+    {
+     "kun": 2,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Oliy matematika",
+     "guruh": "PD-12"
+    },
+    {
+     "kun": 2,
+     "para": 5,
+     "boshlanish": "15:00",
+     "tugash": "16:20",
+     "fan": "Ingliz tili",
+     "guruh": "FM2"
+    },
+    {
+     "kun": 2,
+     "para": 6,
+     "boshlanish": "16:30",
+     "tugash": "17:50",
+     "fan": "Pedagogika",
+     "guruh": "PS-23"
+    },
+    {
+     "kun": 3,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Informatika o'qitish metodikasi",
+     "guruh": "PD-12"
+    },
+    {
+     "kun": 3,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Tarix",
+     "guruh": "IT-22"
+    },
+    {
+     "kun": 3,
+     "para": 4,
+     "boshlanish": "13:30",
+     "tugash": "14:50",
+     "fan": "Veb texnologiyalar",
+     "guruh": "FM1"
+    },
+    {
+     "kun": 3,
+     "para": 5,
+     "boshlanish": "15:00",
+     "tugash": "16:20",
+     "fan": "Dasturlash 2",
+     "guruh": "IT-21"
+    },
+    {
+     "kun": 3,
+     "para": 6,
+     "boshlanish": "16:30",
+     "tugash": "17:50",
+     "fan": "Falsafa",
+     "guruh": "FM2"
+    },
+    {
+     "kun": 4,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Informatika o'qitish metodikasi",
+     "guruh": "FM2"
+    },
+    {
+     "kun": 5,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Oliy matematika",
+     "guruh": "PD-11"
+    },
+    {
+     "kun": 5,
+     "para": 4,
+     "boshlanish": "13:30",
+     "tugash": "14:50",
+     "fan": "Informatika o'qitish metodikasi",
+     "guruh": "IT-21"
+    },
+    {
+     "kun": 5,
+     "para": 5,
+     "boshlanish": "15:00",
+     "tugash": "16:20",
+     "fan": "Tarix",
+     "guruh": "MT-31"
+    },
+    {
+     "kun": 5,
+     "para": 6,
+     "boshlanish": "16:30",
+     "tugash": "17:50",
+     "fan": "Ingliz tili",
+     "guruh": "FM3"
+    },
+    {
+     "kun": 6,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Tarix",
+     "guruh": "FM1"
+    },
+    {
+     "kun": 6,
+     "para": 3,
+     "boshlanish": "11:30",
+     "tugash": "12:50",
+     "fan": "Pedagogika",
+     "guruh": "PS-23"
+    }
+   ]
+  },
+  {
+   "raqam": "1046",
+   "nomi": "Kabinet",
+   "qavat": 1,
+   "sigim": 20,
+   "jadval": [
+    {
+     "kun": 1,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Fizika",
+     "guruh": "MT-31"
+    },
+    {
+     "kun": 1,
+     "para": 4,
+     "boshlanish": "13:30",
+     "tugash": "14:50",
+     "fan": "Dasturlash 2",
+     "guruh": "TA-14"
+    },
+    {
+     "kun": 1,
+     "para": 5,
+     "boshlanish": "15:00",
+     "tugash": "16:20",
+     "fan": "Fizika",
+     "guruh": "FM1"
+    },
+    {
+     "kun": 2,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Tarix",
+     "guruh": "PD-11"
+    },
+    {
+     "kun": 2,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Ingliz tili",
+     "guruh": "PD-11"
+    },
+    {
+     "kun": 2,
+     "para": 3,
+     "boshlanish": "11:30",
+     "tugash": "12:50",
+     "fan": "Pedagogika",
+     "guruh": "MT-31"
+    },
+    {
+     "kun": 2,
+     "para": 5,
+     "boshlanish": "15:00",
+     "tugash": "16:20",
+     "fan": "Pedagogika",
+     "guruh": "PD-11"
+    },
+    {
+     "kun": 2,
+     "para": 6,
+     "boshlanish": "16:30",
+     "tugash": "17:50",
+     "fan": "Falsafa",
+     "guruh": "PD-11"
+    },
+    {
+     "kun": 3,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Oliy matematika",
+     "guruh": "PS-23"
+    },
+    {
+     "kun": 3,
+     "para": 3,
+     "boshlanish": "11:30",
+     "tugash": "12:50",
+     "fan": "Fizika",
+     "guruh": "PS-23"
+    },
+    {
+     "kun": 3,
+     "para": 4,
+     "boshlanish": "13:30",
+     "tugash": "14:50",
+     "fan": "Tarix",
+     "guruh": "PS-23"
+    },
+    {
+     "kun": 4,
+     "para": 4,
+     "boshlanish": "13:30",
+     "tugash": "14:50",
+     "fan": "Dasturlash 2",
+     "guruh": "FM1"
+    },
+    {
+     "kun": 4,
+     "para": 6,
+     "boshlanish": "16:30",
+     "tugash": "17:50",
+     "fan": "Veb texnologiyalar",
+     "guruh": "IT-22"
+    },
+    {
+     "kun": 5,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Informatika o'qitish metodikasi",
+     "guruh": "FM2"
+    },
+    {
+     "kun": 5,
+     "para": 5,
+     "boshlanish": "15:00",
+     "tugash": "16:20",
+     "fan": "Tarix",
+     "guruh": "IT-22"
+    },
+    {
+     "kun": 6,
+     "para": 3,
+     "boshlanish": "11:30",
+     "tugash": "12:50",
+     "fan": "Ingliz tili",
+     "guruh": "FM2"
+    }
+   ]
+  },
+  {
+   "raqam": "1047",
+   "nomi": "Kabinet",
+   "qavat": 1,
+   "sigim": 20,
+   "jadval": [
+    {
+     "kun": 1,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Ingliz tili",
+     "guruh": "FM2"
+    },
+    {
+     "kun": 1,
+     "para": 4,
+     "boshlanish": "13:30",
+     "tugash": "14:50",
+     "fan": "Dasturlash 2",
+     "guruh": "MT-31"
+    },
+    {
+     "kun": 2,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Falsafa",
+     "guruh": "IT-22"
+    },
+    {
+     "kun": 3,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Veb texnologiyalar",
+     "guruh": "PD-12"
+    },
+    {
+     "kun": 4,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Fizika",
+     "guruh": "FM1"
+    },
+    {
+     "kun": 4,
+     "para": 3,
+     "boshlanish": "11:30",
+     "tugash": "12:50",
+     "fan": "Fizika",
+     "guruh": "IT-21"
+    },
+    {
+     "kun": 4,
+     "para": 5,
+     "boshlanish": "15:00",
+     "tugash": "16:20",
+     "fan": "Dasturlash 2",
+     "guruh": "PS-23"
+    },
+    {
+     "kun": 5,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Dasturlash 2",
+     "guruh": "TA-14"
+    },
+    {
+     "kun": 5,
+     "para": 4,
+     "boshlanish": "13:30",
+     "tugash": "14:50",
+     "fan": "Ingliz tili",
+     "guruh": "PS-23"
+    },
+    {
+     "kun": 6,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Psixologiya",
+     "guruh": "PD-11"
+    },
+    {
+     "kun": 6,
+     "para": 3,
+     "boshlanish": "11:30",
+     "tugash": "12:50",
+     "fan": "Informatika o'qitish metodikasi",
+     "guruh": "IT-22"
+    }
+   ]
+  },
+  {
+   "raqam": "2030",
+   "nomi": "Auditoriya",
+   "qavat": 2,
+   "sigim": 40,
+   "jadval": [
+    {
+     "kun": 1,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Veb texnologiyalar",
+     "guruh": "TA-14"
+    },
+    {
+     "kun": 1,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Dasturlash 2",
+     "guruh": "PS-23"
+    },
+    {
+     "kun": 1,
+     "para": 3,
+     "boshlanish": "11:30",
+     "tugash": "12:50",
+     "fan": "Pedagogika",
+     "guruh": "FM3"
+    },
+    {
+     "kun": 1,
+     "para": 4,
+     "boshlanish": "13:30",
+     "tugash": "14:50",
+     "fan": "Psixologiya",
+     "guruh": "FM2"
+    },
+    {
+     "kun": 1,
+     "para": 5,
+     "boshlanish": "15:00",
+     "tugash": "16:20",
+     "fan": "Fizika",
+     "guruh": "MT-31"
+    },
+    {
+     "kun": 1,
+     "para": 6,
+     "boshlanish": "16:30",
+     "tugash": "17:50",
+     "fan": "Informatika o'qitish metodikasi",
+     "guruh": "IT-21"
+    },
+    {
+     "kun": 2,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Psixologiya",
+     "guruh": "MT-31"
+    },
+    {
+     "kun": 2,
+     "para": 5,
+     "boshlanish": "15:00",
+     "tugash": "16:20",
+     "fan": "Falsafa",
+     "guruh": "FM3"
+    },
+    {
+     "kun": 2,
+     "para": 6,
+     "boshlanish": "16:30",
+     "tugash": "17:50",
+     "fan": "Falsafa",
+     "guruh": "PD-11"
+    },
+    {
+     "kun": 3,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Informatika o'qitish metodikasi",
+     "guruh": "IT-21"
+    },
+    {
+     "kun": 3,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Veb texnologiyalar",
+     "guruh": "IT-21"
+    },
+    {
+     "kun": 3,
+     "para": 3,
+     "boshlanish": "11:30",
+     "tugash": "12:50",
+     "fan": "Veb texnologiyalar",
+     "guruh": "IT-21"
+    },
+    {
+     "kun": 3,
+     "para": 6,
+     "boshlanish": "16:30",
+     "tugash": "17:50",
+     "fan": "Psixologiya",
+     "guruh": "PD-12"
+    },
+    {
+     "kun": 4,
+     "para": 3,
+     "boshlanish": "11:30",
+     "tugash": "12:50",
+     "fan": "Veb texnologiyalar",
+     "guruh": "IT-22"
+    },
+    {
+     "kun": 4,
+     "para": 5,
+     "boshlanish": "15:00",
+     "tugash": "16:20",
+     "fan": "Falsafa",
+     "guruh": "PD-12"
+    },
+    {
+     "kun": 4,
+     "para": 6,
+     "boshlanish": "16:30",
+     "tugash": "17:50",
+     "fan": "Tarix",
+     "guruh": "FM3"
+    },
+    {
+     "kun": 5,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Fizika",
+     "guruh": "PD-12"
+    },
+    {
+     "kun": 5,
+     "para": 5,
+     "boshlanish": "15:00",
+     "tugash": "16:20",
+     "fan": "Falsafa",
+     "guruh": "FM1"
+    },
+    {
+     "kun": 5,
+     "para": 6,
+     "boshlanish": "16:30",
+     "tugash": "17:50",
+     "fan": "Psixologiya",
+     "guruh": "PS-23"
+    },
+    {
+     "kun": 6,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Fizika",
+     "guruh": "FM2"
+    },
+    {
+     "kun": 6,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Pedagogika",
+     "guruh": "IT-22"
+    }
+   ]
+  },
+  {
+   "raqam": "2031",
+   "nomi": "Auditoriya",
+   "qavat": 2,
+   "sigim": 40,
+   "jadval": [
+    {
+     "kun": 1,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Tarix",
+     "guruh": "PD-12"
+    },
+    {
+     "kun": 1,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Tarix",
+     "guruh": "TA-14"
+    },
+    {
+     "kun": 1,
+     "para": 3,
+     "boshlanish": "11:30",
+     "tugash": "12:50",
+     "fan": "Falsafa",
+     "guruh": "MT-31"
+    },
+    {
+     "kun": 1,
+     "para": 5,
+     "boshlanish": "15:00",
+     "tugash": "16:20",
+     "fan": "Ingliz tili",
+     "guruh": "IT-22"
+    },
+    {
+     "kun": 2,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Pedagogika",
+     "guruh": "PS-23"
+    },
+    {
+     "kun": 2,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Informatika o'qitish metodikasi",
+     "guruh": "FM2"
+    },
+    {
+     "kun": 3,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Oliy matematika",
+     "guruh": "PS-23"
+    },
+    {
+     "kun": 3,
+     "para": 4,
+     "boshlanish": "13:30",
+     "tugash": "14:50",
+     "fan": "Veb texnologiyalar",
+     "guruh": "FM1"
+    },
+    {
+     "kun": 3,
+     "para": 6,
+     "boshlanish": "16:30",
+     "tugash": "17:50",
+     "fan": "Veb texnologiyalar",
+     "guruh": "TA-14"
+    },
+    {
+     "kun": 4,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Falsafa",
+     "guruh": "PD-12"
+    },
+    {
+     "kun": 4,
+     "para": 4,
+     "boshlanish": "13:30",
+     "tugash": "14:50",
+     "fan": "Pedagogika",
+     "guruh": "FM2"
+    },
+    {
+     "kun": 4,
+     "para": 6,
+     "boshlanish": "16:30",
+     "tugash": "17:50",
+     "fan": "Veb texnologiyalar",
+     "guruh": "PD-12"
+    },
+    {
+     "kun": 5,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Falsafa",
+     "guruh": "MT-31"
+    },
+    {
+     "kun": 5,
+     "para": 5,
+     "boshlanish": "15:00",
+     "tugash": "16:20",
+     "fan": "Pedagogika",
+     "guruh": "IT-21"
+    },
+    {
+     "kun": 5,
+     "para": 6,
+     "boshlanish": "16:30",
+     "tugash": "17:50",
+     "fan": "Fizika",
+     "guruh": "FM2"
+    },
+    {
+     "kun": 6,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Dasturlash 2",
+     "guruh": "TA-14"
+    },
+    {
+     "kun": 6,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Veb texnologiyalar",
+     "guruh": "MT-31"
+    }
+   ]
+  },
+  {
+   "raqam": "2040",
+   "nomi": "Zina zali (LK-2)",
+   "qavat": 2,
+   "sigim": 120,
+   "jadval": [
+    {
+     "kun": 1,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Psixologiya",
+     "guruh": "FM1"
+    },
+    {
+     "kun": 1,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Dasturlash 2",
+     "guruh": "TA-14"
+    },
+    {
+     "kun": 1,
+     "para": 3,
+     "boshlanish": "11:30",
+     "tugash": "12:50",
+     "fan": "Veb texnologiyalar",
+     "guruh": "FM3"
+    },
+    {
+     "kun": 1,
+     "para": 6,
+     "boshlanish": "16:30",
+     "tugash": "17:50",
+     "fan": "Falsafa",
+     "guruh": "IT-22"
+    },
+    {
+     "kun": 2,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Falsafa",
+     "guruh": "IT-22"
+    },
+    {
+     "kun": 2,
+     "para": 3,
+     "boshlanish": "11:30",
+     "tugash": "12:50",
+     "fan": "Falsafa",
+     "guruh": "FM2"
+    },
+    {
+     "kun": 2,
+     "para": 4,
+     "boshlanish": "13:30",
+     "tugash": "14:50",
+     "fan": "Informatika o'qitish metodikasi",
+     "guruh": "FM3"
+    },
+    {
+     "kun": 2,
+     "para": 6,
+     "boshlanish": "16:30",
+     "tugash": "17:50",
+     "fan": "Psixologiya",
+     "guruh": "TA-14"
+    },
+    {
+     "kun": 3,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Dasturlash 2",
+     "guruh": "IT-22"
+    },
+    {
+     "kun": 3,
+     "para": 4,
+     "boshlanish": "13:30",
+     "tugash": "14:50",
+     "fan": "Ingliz tili",
+     "guruh": "FM3"
+    },
+    {
+     "kun": 3,
+     "para": 5,
+     "boshlanish": "15:00",
+     "tugash": "16:20",
+     "fan": "Informatika o'qitish metodikasi",
+     "guruh": "TA-14"
+    },
+    {
+     "kun": 4,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Fizika",
+     "guruh": "PD-12"
+    },
+    {
+     "kun": 4,
+     "para": 3,
+     "boshlanish": "11:30",
+     "tugash": "12:50",
+     "fan": "Psixologiya",
+     "guruh": "FM2"
+    },
+    {
+     "kun": 4,
+     "para": 4,
+     "boshlanish": "13:30",
+     "tugash": "14:50",
+     "fan": "Veb texnologiyalar",
+     "guruh": "FM3"
+    },
+    {
+     "kun": 4,
+     "para": 5,
+     "boshlanish": "15:00",
+     "tugash": "16:20",
+     "fan": "Informatika o'qitish metodikasi",
+     "guruh": "FM1"
+    },
+    {
+     "kun": 4,
+     "para": 6,
+     "boshlanish": "16:30",
+     "tugash": "17:50",
+     "fan": "Veb texnologiyalar",
+     "guruh": "MT-31"
+    },
+    {
+     "kun": 5,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Veb texnologiyalar",
+     "guruh": "PS-23"
+    },
+    {
+     "kun": 5,
+     "para": 3,
+     "boshlanish": "11:30",
+     "tugash": "12:50",
+     "fan": "Psixologiya",
+     "guruh": "PD-12"
+    },
+    {
+     "kun": 5,
+     "para": 5,
+     "boshlanish": "15:00",
+     "tugash": "16:20",
+     "fan": "Falsafa",
+     "guruh": "TA-14"
+    },
+    {
+     "kun": 5,
+     "para": 6,
+     "boshlanish": "16:30",
+     "tugash": "17:50",
+     "fan": "Falsafa",
+     "guruh": "PS-23"
+    },
+    {
+     "kun": 6,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Falsafa",
+     "guruh": "FM3"
+    },
+    {
+     "kun": 6,
+     "para": 3,
+     "boshlanish": "11:30",
+     "tugash": "12:50",
+     "fan": "Psixologiya",
+     "guruh": "FM3"
+    }
+   ]
+  },
+  {
+   "raqam": "2106",
+   "nomi": "Zina zali (LK-5)",
+   "qavat": 2,
+   "sigim": 120,
+   "jadval": [
+    {
+     "kun": 1,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Psixologiya",
+     "guruh": "FM1"
+    },
+    {
+     "kun": 1,
+     "para": 3,
+     "boshlanish": "11:30",
+     "tugash": "12:50",
+     "fan": "Pedagogika",
+     "guruh": "FM3"
+    },
+    {
+     "kun": 1,
+     "para": 4,
+     "boshlanish": "13:30",
+     "tugash": "14:50",
+     "fan": "Ingliz tili",
+     "guruh": "FM3"
+    },
+    {
+     "kun": 1,
+     "para": 5,
+     "boshlanish": "15:00",
+     "tugash": "16:20",
+     "fan": "Fizika",
+     "guruh": "FM2"
+    },
+    {
+     "kun": 1,
+     "para": 6,
+     "boshlanish": "16:30",
+     "tugash": "17:50",
+     "fan": "Oliy matematika",
+     "guruh": "IT-21"
+    },
+    {
+     "kun": 2,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Dasturlash 2",
+     "guruh": "PS-23"
+    },
+    {
+     "kun": 2,
+     "para": 3,
+     "boshlanish": "11:30",
+     "tugash": "12:50",
+     "fan": "Informatika o'qitish metodikasi",
+     "guruh": "FM3"
+    },
+    {
+     "kun": 2,
+     "para": 5,
+     "boshlanish": "15:00",
+     "tugash": "16:20",
+     "fan": "Informatika o'qitish metodikasi",
+     "guruh": "FM1"
+    },
+    {
+     "kun": 2,
+     "para": 6,
+     "boshlanish": "16:30",
+     "tugash": "17:50",
+     "fan": "Pedagogika",
+     "guruh": "MT-31"
+    },
+    {
+     "kun": 3,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Tarix",
+     "guruh": "IT-22"
+    },
+    {
+     "kun": 3,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Psixologiya",
+     "guruh": "FM1"
+    },
+    {
+     "kun": 3,
+     "para": 3,
+     "boshlanish": "11:30",
+     "tugash": "12:50",
+     "fan": "Ingliz tili",
+     "guruh": "PD-12"
+    },
+    {
+     "kun": 3,
+     "para": 4,
+     "boshlanish": "13:30",
+     "tugash": "14:50",
+     "fan": "Psixologiya",
+     "guruh": "PD-12"
+    },
+    {
+     "kun": 3,
+     "para": 5,
+     "boshlanish": "15:00",
+     "tugash": "16:20",
+     "fan": "Fizika",
+     "guruh": "FM1"
+    },
+    {
+     "kun": 3,
+     "para": 6,
+     "boshlanish": "16:30",
+     "tugash": "17:50",
+     "fan": "Falsafa",
+     "guruh": "MT-31"
+    },
+    {
+     "kun": 4,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Veb texnologiyalar",
+     "guruh": "IT-21"
+    },
+    {
+     "kun": 4,
+     "para": 4,
+     "boshlanish": "13:30",
+     "tugash": "14:50",
+     "fan": "Fizika",
+     "guruh": "MT-31"
+    },
+    {
+     "kun": 4,
+     "para": 5,
+     "boshlanish": "15:00",
+     "tugash": "16:20",
+     "fan": "Veb texnologiyalar",
+     "guruh": "IT-22"
+    },
+    {
+     "kun": 4,
+     "para": 6,
+     "boshlanish": "16:30",
+     "tugash": "17:50",
+     "fan": "Informatika o'qitish metodikasi",
+     "guruh": "PS-23"
+    },
+    {
+     "kun": 5,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Dasturlash 2",
+     "guruh": "MT-31"
+    },
+    {
+     "kun": 5,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Informatika o'qitish metodikasi",
+     "guruh": "IT-22"
+    },
+    {
+     "kun": 5,
+     "para": 3,
+     "boshlanish": "11:30",
+     "tugash": "12:50",
+     "fan": "Falsafa",
+     "guruh": "PD-11"
+    },
+    {
+     "kun": 5,
+     "para": 4,
+     "boshlanish": "13:30",
+     "tugash": "14:50",
+     "fan": "Oliy matematika",
+     "guruh": "FM1"
+    },
+    {
+     "kun": 5,
+     "para": 6,
+     "boshlanish": "16:30",
+     "tugash": "17:50",
+     "fan": "Psixologiya",
+     "guruh": "TA-14"
+    },
+    {
+     "kun": 6,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Dasturlash 2",
+     "guruh": "TA-14"
+    },
+    {
+     "kun": 6,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Oliy matematika",
+     "guruh": "PS-23"
+    },
+    {
+     "kun": 6,
+     "para": 3,
+     "boshlanish": "11:30",
+     "tugash": "12:50",
+     "fan": "Pedagogika",
+     "guruh": "FM3"
+    }
+   ]
+  },
+  {
+   "raqam": "2154",
+   "nomi": "Markaziy ochiq hovli",
+   "qavat": 2,
+   "sigim": null,
+   "jadval": []
+  },
+  {
+   "raqam": "2060",
+   "nomi": "Kafedra",
+   "qavat": 2,
+   "sigim": 15,
+   "jadval": []
+  },
+  {
+   "raqam": "2061",
+   "nomi": "Kafedra",
+   "qavat": 2,
+   "sigim": 15,
+   "jadval": []
+  },
+  {
+   "raqam": "2070",
+   "nomi": "Auditoriya",
+   "qavat": 2,
+   "sigim": 40,
+   "jadval": [
+    {
+     "kun": 1,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Dasturlash 2",
+     "guruh": "TA-14"
+    },
+    {
+     "kun": 1,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Pedagogika",
+     "guruh": "PD-11"
+    },
+    {
+     "kun": 1,
+     "para": 3,
+     "boshlanish": "11:30",
+     "tugash": "12:50",
+     "fan": "Veb texnologiyalar",
+     "guruh": "FM1"
+    },
+    {
+     "kun": 1,
+     "para": 4,
+     "boshlanish": "13:30",
+     "tugash": "14:50",
+     "fan": "Dasturlash 2",
+     "guruh": "MT-31"
+    },
+    {
+     "kun": 1,
+     "para": 5,
+     "boshlanish": "15:00",
+     "tugash": "16:20",
+     "fan": "Informatika o'qitish metodikasi",
+     "guruh": "FM3"
+    },
+    {
+     "kun": 2,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Ingliz tili",
+     "guruh": "FM1"
+    },
+    {
+     "kun": 2,
+     "para": 3,
+     "boshlanish": "11:30",
+     "tugash": "12:50",
+     "fan": "Veb texnologiyalar",
+     "guruh": "IT-22"
+    },
+    {
+     "kun": 2,
+     "para": 4,
+     "boshlanish": "13:30",
+     "tugash": "14:50",
+     "fan": "Pedagogika",
+     "guruh": "MT-31"
+    },
+    {
+     "kun": 2,
+     "para": 6,
+     "boshlanish": "16:30",
+     "tugash": "17:50",
+     "fan": "Oliy matematika",
+     "guruh": "PD-11"
+    },
+    {
+     "kun": 3,
+     "para": 4,
+     "boshlanish": "13:30",
+     "tugash": "14:50",
+     "fan": "Oliy matematika",
+     "guruh": "FM3"
+    },
+    {
+     "kun": 3,
+     "para": 6,
+     "boshlanish": "16:30",
+     "tugash": "17:50",
+     "fan": "Ingliz tili",
+     "guruh": "PD-12"
+    },
+    {
+     "kun": 4,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Veb texnologiyalar",
+     "guruh": "IT-22"
+    },
+    {
+     "kun": 4,
+     "para": 3,
+     "boshlanish": "11:30",
+     "tugash": "12:50",
+     "fan": "Falsafa",
+     "guruh": "PD-12"
+    },
+    {
+     "kun": 4,
+     "para": 4,
+     "boshlanish": "13:30",
+     "tugash": "14:50",
+     "fan": "Dasturlash 2",
+     "guruh": "FM1"
+    },
+    {
+     "kun": 4,
+     "para": 5,
+     "boshlanish": "15:00",
+     "tugash": "16:20",
+     "fan": "Tarix",
+     "guruh": "TA-14"
+    },
+    {
+     "kun": 5,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Psixologiya",
+     "guruh": "MT-31"
+    },
+    {
+     "kun": 6,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Informatika o'qitish metodikasi",
+     "guruh": "MT-31"
+    },
+    {
+     "kun": 6,
+     "para": 3,
+     "boshlanish": "11:30",
+     "tugash": "12:50",
+     "fan": "Falsafa",
+     "guruh": "IT-21"
+    }
+   ]
+  },
+  {
+   "raqam": "2080",
+   "nomi": "Kabinet",
+   "qavat": 2,
+   "sigim": 20,
+   "jadval": [
+    {
+     "kun": 1,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Falsafa",
+     "guruh": "PD-11"
+    },
+    {
+     "kun": 1,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Ingliz tili",
+     "guruh": "PS-23"
+    },
+    {
+     "kun": 2,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Falsafa",
+     "guruh": "MT-31"
+    },
+    {
+     "kun": 2,
+     "para": 3,
+     "boshlanish": "11:30",
+     "tugash": "12:50",
+     "fan": "Fizika",
+     "guruh": "IT-22"
+    },
+    {
+     "kun": 3,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Oliy matematika",
+     "guruh": "IT-22"
+    },
+    {
+     "kun": 3,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Oliy matematika",
+     "guruh": "FM1"
+    },
+    {
+     "kun": 3,
+     "para": 4,
+     "boshlanish": "13:30",
+     "tugash": "14:50",
+     "fan": "Dasturlash 2",
+     "guruh": "PS-23"
+    },
+    {
+     "kun": 3,
+     "para": 6,
+     "boshlanish": "16:30",
+     "tugash": "17:50",
+     "fan": "Veb texnologiyalar",
+     "guruh": "IT-22"
+    },
+    {
+     "kun": 4,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Informatika o'qitish metodikasi",
+     "guruh": "FM3"
+    },
+    {
+     "kun": 4,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Tarix",
+     "guruh": "IT-22"
+    },
+    {
+     "kun": 4,
+     "para": 4,
+     "boshlanish": "13:30",
+     "tugash": "14:50",
+     "fan": "Fizika",
+     "guruh": "FM3"
+    },
+    {
+     "kun": 5,
+     "para": 3,
+     "boshlanish": "11:30",
+     "tugash": "12:50",
+     "fan": "Informatika o'qitish metodikasi",
+     "guruh": "PD-11"
+    },
+    {
+     "kun": 5,
+     "para": 4,
+     "boshlanish": "13:30",
+     "tugash": "14:50",
+     "fan": "Tarix",
+     "guruh": "FM2"
+    }
+   ]
+  },
+  {
+   "raqam": "2081",
+   "nomi": "Kabinet",
+   "qavat": 2,
+   "sigim": 20,
+   "jadval": [
+    {
+     "kun": 1,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Veb texnologiyalar",
+     "guruh": "FM3"
+    },
+    {
+     "kun": 2,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Dasturlash 2",
+     "guruh": "FM2"
+    },
+    {
+     "kun": 2,
+     "para": 3,
+     "boshlanish": "11:30",
+     "tugash": "12:50",
+     "fan": "Fizika",
+     "guruh": "FM3"
+    },
+    {
+     "kun": 2,
+     "para": 4,
+     "boshlanish": "13:30",
+     "tugash": "14:50",
+     "fan": "Oliy matematika",
+     "guruh": "FM3"
+    },
+    {
+     "kun": 3,
+     "para": 1,
+     "boshlanish": "08:30",
+     "tugash": "09:50",
+     "fan": "Informatika o'qitish metodikasi",
+     "guruh": "FM2"
+    },
+    {
+     "kun": 3,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Pedagogika",
+     "guruh": "FM2"
+    },
+    {
+     "kun": 3,
+     "para": 4,
+     "boshlanish": "13:30",
+     "tugash": "14:50",
+     "fan": "Veb texnologiyalar",
+     "guruh": "PD-11"
+    },
+    {
+     "kun": 3,
+     "para": 5,
+     "boshlanish": "15:00",
+     "tugash": "16:20",
+     "fan": "Dasturlash 2",
+     "guruh": "TA-14"
+    },
+    {
+     "kun": 4,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Veb texnologiyalar",
+     "guruh": "MT-31"
+    },
+    {
+     "kun": 5,
+     "para": 2,
+     "boshlanish": "10:00",
+     "tugash": "11:20",
+     "fan": "Informatika o'qitish metodikasi",
+     "guruh": "FM1"
+    },
+    {
+     "kun": 5,
+     "para": 3,
+     "boshlanish": "11:30",
+     "tugash": "12:50",
+     "fan": "Informatika o'qitish metodikasi",
+     "guruh": "IT-21"
+    },
+    {
+     "kun": 5,
+     "para": 4,
+     "boshlanish": "13:30",
+     "tugash": "14:50",
+     "fan": "Falsafa",
+     "guruh": "PS-23"
+    }
+   ]
+  }
+ ]
+}

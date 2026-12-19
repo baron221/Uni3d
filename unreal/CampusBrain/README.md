@@ -159,6 +159,7 @@ Sozlamalarni o'zgartirish uchun **Place Actors** oynasidan `CampusDataLoader`, `
 Level'da bo'lmasa, GameMode ularni standart sozlamalar bilan o'zi yaratadi.
 
 - **CampusDataLoader**: Manba (JSON fayl yoki REST API), JsonFayl, ApiManzil, Avtorizatsiya, YangilashSoniya.
+- **CampusBinoModel** (bino rejimi, *Campus|API*): bApidanOqish, ApiManzil, Avtorizatsiya, ApiYangilashSoniya (60 s).
 - **CampusGenerator**: SmBirlikka (xaritaning 1 birligi = 25 sm), QavatBalandligi (360 sm),
   haqiqiy model sozlamalari (pastda).
 - **CampusPeopleFlow**: odamlar soni, tezligi, tezlashtirish, yo'lak eni.
@@ -186,6 +187,18 @@ kameralar soni va ishlayotganlari. Paketlashda bu fayl o'yin bilan birga ko'chir
 
 Manba = REST API bo'lsa, `GET {ApiManzil}binolar` so'raladi (standart: `http://localhost:8000/api/v1/binolar`),
 javob yuqoridagi formatda bo'lishi kerak. Xato bo'lsa oxirgi ma'lumot qoladi va yuqorida **ESKI** yozuvi chiqadi.
+
+### Xonalar holati (bino rejimi)
+
+Xonalarning shakli va joyi `Content/Data/xonalar.json` dan (Blender eksporti), holati esa dashboard API'sidan olinadi:
+`GET {ApiManzil}xonalar` (standart: `http://localhost:8000/api/v1/xonalar`), har 60 soniyada.
+API'ni ishga tushirish: omborning `dashboard/` papkasida `python3 server.py`.
+
+Javobdagi har xona uchun `raqam` bo'yicha moslanadi va xona panelida chiqadi:
+`band` (bugungi bandlik, %; -1 = dars xonasi emas), `hozir_band`, `joriy_dars`, `keyingi_dars`
+(`fan`, `guruh`, `boshlanish`, `tugash`). API ishlamay qolsa, oxirgi ma'lumot qoladi va panelda
+"Ma'lumot: eski, oxirgisi HH:MM" qatori chiqadi. API kerak bo'lmasa `bApidanOqish` ni o'chiring:
+unda `xonalar.json` dagi `band` maydoni ishlatiladi.
 
 ## Kampus rejimi: Blender modelini ulash
 
@@ -223,7 +236,8 @@ Katta `.blend` / `.fbx` fayllarni GitHub'ga qo'yishda 100 MB dan kattasi uchun G
 
 ## Tekshirilmagan narsalar
 
-- Kod haqiqiy Unreal Engine'da kompilyatsiya qilinmagan va ishga tushirilmagan. Faqat soxta
+- Kod haqiqiy Unreal Engine'da kompilyatsiya qilinmagan va ishga tushirilmagan (xonalar holatini
+  API'dan o'qish qismi ham). Faqat soxta
   Unreal sarlavhalari bilan sintaksis tekshiruvidan xatosiz o'tdi. Birinchi build'da kichik
   xatolar chiqishi mumkin; chiqsa, xato matnini yuboring.
 - Haqiqiy `univ-app.blend` hali ulanmagan: 45 MB fayl Drive orqali menga yuklab olinmadi.
