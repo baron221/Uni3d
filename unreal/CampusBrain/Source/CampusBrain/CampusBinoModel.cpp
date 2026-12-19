@@ -11,6 +11,8 @@
 #include "EngineUtils.h"
 #include "GameFramework/GameModeBase.h"
 #include "GameFramework/PlayerController.h"
+#include "HttpModule.h"
+#include "Interfaces/IHttpResponse.h"
 #include "Kismet/GameplayStatics.h"
 #include "Materials/MaterialInstanceDynamic.h"
 #include "Materials/MaterialInterface.h"
@@ -18,6 +20,7 @@
 #include "Misc/Paths.h"
 #include "Serialization/JsonReader.h"
 #include "Serialization/JsonSerializer.h"
+#include "TimerManager.h"
 #include "UObject/ConstructorHelpers.h"
 
 namespace
@@ -43,6 +46,22 @@ namespace
 		if (!O->TryGetArrayField(Nom, A) || !A || A->Num() < 3) return false;
 		V = FVector((*A)[0]->AsNumber(), (*A)[1]->AsNumber(), (*A)[2]->AsNumber());
 		return true;
+	}
+
+	// {"fan": "...", "guruh": "...", "boshlanish": "10:00", "tugash": "11:20"} -> "Pedagogika, FM2 (10:00-11:20)"
+	FString DarsMatni(const TSharedPtr<FJsonObject>& O, const TCHAR* Nom)
+	{
+		const TSharedPtr<FJsonObject>* D = nullptr;
+		if (!O->TryGetObjectField(Nom, D) || !D || !D->IsValid()) return FString();
+		FString Fan, Guruh, B, T;
+		(*D)->TryGetStringField(TEXT("fan"), Fan);
+		(*D)->TryGetStringField(TEXT("guruh"), Guruh);
+		(*D)->TryGetStringField(TEXT("boshlanish"), B);
+		(*D)->TryGetStringField(TEXT("tugash"), T);
+		FString S = Fan;
+		if (!Guruh.IsEmpty()) S += (S.IsEmpty() ? TEXT("") : TEXT(", ")) + Guruh;
+		if (!B.IsEmpty()) S += FString::Printf(TEXT(" (%s-%s)"), *B, *T);
+		return S;
 	}
 }
 
@@ -135,6 +154,75 @@ void ACampusBinoModel::BeginPlay()
 	if (ModelBor()) HolatMatni += FString::Printf(TEXT("  |  model: %d qism, o'qlar %s"), Model.Num(), *OqlarMatni());
 	else HolatMatni += TEXT("  |  model topilmadi: eskiz");
 	UE_LOG(LogCampus, Log, TEXT("Bino: %s"), *HolatMatni);
+
+	if (bApidanOqish && XonalarBor())
+	{
+		HolatniYukla();
+		GetWorldTimerManager().SetTimer(ApiTaymer, this, &ACampusBinoModel::HolatniYukla, FMath::Max(10.f, ApiYangilashSoniya), true);
+	}
+}
+
+void ACampusBinoModel::HolatniYukla()
+{
+	FString Url = ApiManzil;
+	if (!Url.EndsWith(TEXT("/"))) Url += TEXT("/");
+	Url += TEXT("xonalar");
+	const TSharedRef<IHttpRequest, ESPMode::ThreadSafe> Req = FHttpModule::Get().CreateRequest();
+	Req->SetURL(Url);
+	Req->SetVerb(TEXT("GET"));
+	Req->SetHeader(TEXT("Accept"), TEXT("application/json"));
+	if (!Avtorizatsiya.IsEmpty()) Req->SetHeader(TEXT("Authorization"), Avtorizatsiya);
+	Req->SetTimeout(20.f);
+	Req->OnProcessRequestComplete().BindUObject(this, &ACampusBinoModel::ApiTayyor);
+	Req->ProcessRequest();
+}
+
+void ACampusBinoModel::ApiTayyor(FHttpRequestPtr Req, FHttpResponsePtr Res, bool bUlandi)
+{
+	if (!bUlandi || !Res.IsValid()) { ApiXato(TEXT("serverga ulanib bo'lmadi")); return; }
+	const int32 Kod = Res->GetResponseCode();
+	if (Kod < 200 || Kod >= 300) { ApiXato(FString::Printf(TEXT("server javobi %d"), Kod)); return; }
+	FString Sabab;
+	if (!ApiJavobiniOqi(Res->GetContentAsString(), Sabab)) { ApiXato(Sabab); return; }
+	bApiBor = true;
+	bApiEski = false;
+	ApiVaqt = FDateTime::Now();   // kompyuterning mahalliy vaqti
+}
+
+bool ACampusBinoModel::ApiJavobiniOqi(const FString& Matn, FString& Sabab)
+{
+	TSharedPtr<FJsonObject> O;
+	const TSharedRef<TJsonReader<TCHAR>> R = TJsonReaderFactory<TCHAR>::Create(Matn);
+	if (!FJsonSerializer::Deserialize(R, O) || !O.IsValid()) { Sabab = TEXT("JSON o'qilmadi"); return false; }
+	const TArray<TSharedPtr<FJsonValue>>* Arr = nullptr;
+	if (!O->TryGetArrayField(TEXT("xonalar"), Arr) || !Arr) { Sabab = TEXT("\"xonalar\" ro'yxati yo'q"); return false; }
+
+	int32 Mos = 0;
+	for (const TSharedPtr<FJsonValue>& V : *Arr)
+	{
+		const TSharedPtr<FJsonObject> X = V.IsValid() ? V->AsObject() : nullptr;
+		if (!X.IsValid()) continue;
+		FString Raqam;
+		if (!X->TryGetStringField(TEXT("raqam"), Raqam)) continue;
+		const int32 I = XonaTop(Raqam);
+		if (I < 0) continue;   // modelda yo'q xona
+		FCampusXona& Xn = XonaRoyxat[I];
+		double D = 0.0;
+		if (X->TryGetNumberField(TEXT("band"), D)) Xn.Band = (int32)D;
+		X->TryGetBoolField(TEXT("hozir_band"), Xn.bHozirBand);
+		Xn.JoriyDars = DarsMatni(X, TEXT("joriy_dars"));
+		Xn.KeyingiDars = DarsMatni(X, TEXT("keyingi_dars"));
+		Xn.bApiHolat = true;
+		++Mos;
+	}
+	UE_LOG(LogCampus, Log, TEXT("Xonalar holati API'dan: %d/%d xona"), Mos, XonaRoyxat.Num());
+	return true;
+}
+
+void ACampusBinoModel::ApiXato(const FString& Sabab)
+{
+	UE_LOG(LogCampus, Warning, TEXT("Xonalar holati yangilanmadi: %s"), *Sabab);
+	bApiEski = bApiBor;   // oldingi ma'lumot qoladi, lekin endi eski
 }
 
 void ACampusBinoModel::XonalarniOqi()

@@ -1,0 +1,6 @@
+{ "meta": {"manba": "Sinov ma'lumotlari", "yangilangan": "2026-12-18T09:00:00+05:00"},
+  "hamkor_universitetlar": 74, "davlatlar": 23, "memorandumlar": 58,
+  "almashinuv": {"ketgan_talaba": 46, "kelgan_talaba": 31, "ketgan_oqituvchi": 22, "kelgan_oqituvchi": 18},
+  "qoshma_dasturlar": 6, "xorijiy_oqituvchilar": 19,
+  "davlatlar_kesimida": [["Koreya",14],["Rossiya",12],["Turkiya",9],["Xitoy",8],["Germaniya",6],["Qozog'iston",6]]
+}

@@ -1,0 +1,7 @@
+{ "meta": {"manba": "Sinov ma'lumotlari", "yangilangan": "2026-12-18T09:00:00+05:00"},
+  "davomat_foiz": 86.4,
+  "fakultet_davomati": [["1-fakultet",91],["2-fakultet",88],["3-fakultet",87],["4-fakultet",86],["5-fakultet",85],["6-fakultet",84],["7-fakultet",83],["8-fakultet",79]],
+  "past_guruhlar": [["G-214",61],["G-118",64],["G-305",66],["G-422",68],["G-109",71]],
+  "ortacha_ball": 72.5, "qarzdorlar": 1140, "hozirgi_darslar": 212, "auditoriya_bandligi": 74,
+  "qabul": {"reja": 4200, "bajarildi": 4086}
+}

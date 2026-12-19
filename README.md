@@ -8,6 +8,7 @@ Asosiy yo'l Unreal Engine 5; Unity versiyasi ham saqlanib qolgan.
 | Papka | Nima bor |
 |---|---|
 | `unreal/CampusBrain/` | Unreal Engine 5.4+ loyihasi: C++ kod, `Config`, `Content/Data` (binolar, xonalar), `Tools/blender_unreal_export.py`. Batafsil: [unreal/CampusBrain/README.md](unreal/CampusBrain/README.md) |
+| `dashboard/` | Campus Brain dashboard (MVP) va API serveri `server.py`: `/api/v1/xonalar` (xonalar holati), "3D bino" yorlig'i. Batafsil: [dashboard/README.md](dashboard/README.md) |
 | `unity/CampusBrain3D/` | Birinchi Unity versiyasi (skriptlar va sinov ma'lumotlari). Batafsil: [unity/CampusBrain3D/README.md](unity/CampusBrain3D/README.md) |
 
 Blender modeli (`univ-app.blend`) va undan eksport qilingan fayllar (`.glb`, `.fbx`) shu omborga Git LFS orqali qo'shiladi.

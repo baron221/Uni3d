@@ -1,0 +1,13 @@
+{ "meta": {"manba": "Sinov ma'lumotlari", "yangilangan": "2026-12-18T09:00:00+05:00"},
+  "bugun_yangi": 9, "jarayonda": 24, "bugun_bajarildi": 14, "muddati_otgan": 4, "ortacha_kun": 1.8,
+  "royxat": [
+    {"raqam":"A-1287","bino":"b11","turi":"santexnika","kun":5},
+    {"raqam":"A-1291","bino":"b3","turi":"elektr","kun":4},
+    {"raqam":"A-1295","bino":"b6","turi":"isitish","kun":4},
+    {"raqam":"A-1299","bino":"b9","turi":"tamirlash","kun":4},
+    {"raqam":"A-1304","bino":"b1","turi":"internet","kun":2},
+    {"raqam":"A-1310","bino":"b2","turi":"mebel","kun":1},
+    {"raqam":"A-1312","bino":"b12","turi":"santexnika","kun":1},
+    {"raqam":"A-1315","bino":"b5","turi":"elektr","kun":0}
+  ]
+}

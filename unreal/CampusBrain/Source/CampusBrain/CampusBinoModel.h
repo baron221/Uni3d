@@ -2,10 +2,13 @@
 // Model aktyorlari level'ga import qilingan bo'lsa, ularni balandlik bo'yicha qavatlarga ajratadi.
 // Xonalar Content/Data/xonalar.json'dan o'qiladi (Tools/blender_unreal_export.py yozadi).
 // Model topilmasa, xonalarni oddiy plitalar bilan chizadi (eskiz), boshqaruvni sinash uchun.
+// Xonalarning holati (bandlik, joriy dars) dashboard API'sidan olinadi: GET {ApiManzil}xonalar,
+// har ApiYangilashSoniya soniyada. API ishlamasa oxirgi ma'lumot qoladi va "eski" deb belgilanadi.
 #pragma once
 
 #include "CoreMinimal.h"
 #include "GameFramework/Actor.h"
+#include "Interfaces/IHttpRequest.h"
 #include "CampusBinoModel.generated.h"
 
 class UStaticMeshComponent;
@@ -35,6 +38,11 @@ struct FCampusXona
 	float Maydon = 0.f;               // m2
 	bool bTaxminiy = true;            // maydon chegaradan hisoblangan
 	int32 Band = -1;                  // bandlik, %; -1 = noma'lum
+	// API'dan (dashboard: GET /api/v1/xonalar)
+	bool bApiHolat = false;           // shu xona uchun API javobi kelganmi
+	bool bHozirBand = false;          // hozir dars bormi
+	FString JoriyDars;                // "Pedagogika, FM2 (10:00-11:20)"; bo'sh = dars yo'q
+	FString KeyingiDars;
 };
 
 UCLASS()
@@ -60,6 +68,13 @@ public:
 	UPROPERTY(EditAnywhere, Category = "Campus|Bino") bool bEskiz = true;
 	UPROPERTY(EditAnywhere, Category = "Campus|Bino") float YorliqKattaligi = 90.f;
 
+	// Dashboard API'si: xonalar holati (bandlik, joriy dars). O'chirilsa faqat xonalar.json'dagi "band" ishlatiladi.
+	UPROPERTY(EditAnywhere, Category = "Campus|API") bool bApidanOqish = true;
+	UPROPERTY(EditAnywhere, Category = "Campus|API") FString ApiManzil = TEXT("http://localhost:8000/api/v1/");
+	// Bo'sh bo'lmasa "Authorization" sarlavhasiga qo'yiladi (masalan: Bearer ...)
+	UPROPERTY(EditAnywhere, Category = "Campus|API") FString Avtorizatsiya;
+	UPROPERTY(EditAnywhere, Category = "Campus|API", meta = (ClampMin = "10")) float ApiYangilashSoniya = 60.f;
+
 	bool IsTayyor() const { return bTayyor; }
 	bool ModelBor() const { return Model.Num() > 0; }
 	bool XonalarBor() const { return XonaRoyxat.Num() > 0; }
@@ -80,6 +95,13 @@ public:
 	const TArray<FCampusXona>& Xonalar() const { return XonaRoyxat; }
 	int32 XonaTop(const FString& Raqam) const;          // -1 = yo'q
 	int32 XonaNuqtada(const FVector& P) const;          // -1 = yo'q
+
+	// API holati: hali javob yo'q / yangi / eski (oxirgi so'rov xato bo'ldi)
+	bool ApiYoqilgan() const { return bApidanOqish; }
+	bool ApiMalumotBor() const { return bApiBor; }
+	bool ApiEski() const { return bApiEski; }
+	FDateTime ApiOxirgiYuklash() const { return ApiVaqt; }
+	void HolatniYukla();
 	void Tanla(int32 I);
 	int32 Tanlangan() const { return Tanl; }
 	const FCampusXona* TanlanganXona() const { return XonaRoyxat.IsValidIndex(Tanl) ? &XonaRoyxat[Tanl] : nullptr; }
@@ -104,6 +126,9 @@ private:
 	FVector Ogir(const FVector& Metr, int32 SX, int32 SY, bool bAlmash) const;
 	FVector Ogir(const FVector& Metr) const { return Ogir(Metr, OqX, OqY, bOqAlmash); }
 	bool QismKorinadi(int32 Q, bool bTomQism) const;
+	void ApiTayyor(FHttpRequestPtr Req, FHttpResponsePtr Res, bool bUlandi);
+	bool ApiJavobiniOqi(const FString& Matn, FString& Sabab);
+	void ApiXato(const FString& Sabab);
 
 	UPROPERTY(VisibleAnywhere) USceneComponent* Ildiz;
 	UPROPERTY(VisibleAnywhere) UInstancedStaticMeshComponent* EskizPlita;
@@ -127,4 +152,8 @@ private:
 	int32 OqX = 1, OqY = -1;
 	bool bOqAlmash = false;
 	FString HolatMatni;
+	bool bApiBor = false;
+	bool bApiEski = false;
+	FDateTime ApiVaqt;
+	FTimerHandle ApiTaymer;
 };

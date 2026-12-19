@@ -199,10 +199,13 @@ void ACampusHUD::BinoHUD(ACampusGameMode* G, float TepaH)
 	// O'ngda: tanlangan xona
 	if (const FCampusXona* Xn = B->TanlanganXona())
 	{
-		const float PW = 340 * K, PX = Ek - PW - 20 * K, PY = TepaH + 20 * K;
+		const bool bApi = B->ApiYoqilgan() && B->ApiMalumotBor();
+		const float PW = (bApi ? 460 : 340) * K, PX = Ek - PW - 20 * K, PY = TepaH + 20 * K;   // dars nomi uchun kengroq
 		const float Qator = 30 * K;
 		const bool bBand = Xn->Band >= 0;
-		const float PH = 96 * K + Qator * (bBand ? 3 : 2) + 16 * K;
+		const bool bDars = bApi && Xn->bApiHolat && Xn->Band >= 0;   // dars xonasi
+		const int32 QatorSoni = 2 + (bBand ? 1 : 0) + (bDars ? 2 : 0) + (bApi && B->ApiEski() ? 1 : 0);
+		const float PH = 96 * K + Qator * QatorSoni + 16 * K;
 		Panel(PX, PY, PW, PH, Fon);
 		Panel(PX, PY, 4 * K, PH, Pushti);
 		Matn(FString::Printf(TEXT("Xona %s"), *Xn->Raqam), PX + 18 * K, PY + 14 * K, Oq, 1.15f, GEngine->GetLargeFont());
@@ -220,6 +223,14 @@ void ACampusHUD::BinoHUD(ACampusGameMode* G, float TepaH)
 		if (bBand)
 			Qatorlar.Add({ TEXT("Bandlik"), FString::Printf(TEXT("%d%%"), Xn->Band),
 				Xn->Band >= 85 ? Qizil : Xn->Band >= 70 ? Sariq : Yashil });
+		if (bDars)
+		{
+			Qatorlar.Add({ TEXT("Hozir"), Xn->bHozirBand && !Xn->JoriyDars.IsEmpty() ? Xn->JoriyDars : FString(TEXT("bo'sh")),
+				Xn->bHozirBand ? Pushti : Yashil });
+			Qatorlar.Add({ TEXT("Keyingi"), Xn->KeyingiDars.IsEmpty() ? FString(TEXT("bugun yo'q")) : Xn->KeyingiDars, Oq });
+		}
+		if (bApi && B->ApiEski())
+			Qatorlar.Add({ TEXT("Ma'lumot"), FString::Printf(TEXT("eski, oxirgisi %s"), *B->ApiOxirgiYuklash().ToString(TEXT("%H:%M"))), Sariq });
 		float Y0 = PY + 90 * K;
 		for (const FQ& Q : Qatorlar)
 		{
